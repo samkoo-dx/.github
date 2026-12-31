@@ -37,12 +37,6 @@ body:
     validations:
       required: true
   - type: textarea
-    id: impact
-    attributes:
-      label: 영향 범위
-      description: 개발자 작업 방식 · 검사 · 배포에 생기는 변화
-      placeholder: "- 이후 PR에서 타입 오류 시 병합 차단"
-  - type: textarea
     id: done
     attributes:
       label: 완료 기준
