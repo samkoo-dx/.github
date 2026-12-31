@@ -11,7 +11,7 @@ samkoo-dx 조직 공통 기본 파일 레포 · DX전략팀 관리
 
 - 조직 내 모든 레포에 적용되는 기본 양식 · 작업 규칙 보관
 - 레포에 같은 종류 파일이 없으면 이 레포 파일이 자동 적용
-- 레포에 자체 파일이 있으면 레포 파일 우선 (예: GitHub Flow 전환 레포의 PR 양식)
+- 레포에 자체 파일이 있으면 레포 파일 우선 (예: 자체 PR 양식이 있는 레포)
 
 ## 2. 파일 구성
 
@@ -20,7 +20,7 @@ samkoo-dx 조직 공통 기본 파일 레포 · DX전략팀 관리
 | `CONTRIBUTING.md` | 공통 작업 규칙 (GitHub Flow) | 각 레포 이슈 · PR 화면의 작업 규칙 링크 |
 | `CONTRIBUTING-gitflow.md` | 기존 규칙 (전환 전 레포 · 이력 보관) | 전환 완료 후 삭제 예정 |
 | `.github/ISSUE_TEMPLATE/` | 이슈 양식 6종 (기능 · 오류 · 운영 · 문서 · 리팩토링 · 테스트) | 새 이슈 작성 화면 |
-| `.github/pull_request_template.md` | 기본 PR 양식 (전환 전 레포용) | 새 PR 작성 화면 |
+| `.github/pull_request_template.md` | 기본 PR 양식 (GitHub Flow 통합 양식 · main 대상 PR 1종) | 새 PR 작성 화면 |
 | `profile/README.md` | 조직 첫 화면 소개 | 조직 Overview |
 
 ## 3. 운영 원칙
