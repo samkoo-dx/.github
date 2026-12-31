@@ -13,7 +13,7 @@
 
 ## 1. 작업 흐름
 
-이슈 등록 → `feature` 브랜치 → main 대상 PR → 자동 검사 · 동료 승인 → main 병합 → 버전 발행 → 팀장 승인 → 운영 배포
+이슈 등록 → 작업 브랜치 → main 대상 PR → 자동 검사 · 동료 승인 → main 병합 → 버전 발행 → 팀장 승인 → 운영 배포
 
 - 이슈 없는 작업 · PR 없는 병합 금지 **[차단]**
 - main 병합 ≠ 운영 반영 · 운영 반영은 버전 단위 별도 승인
@@ -21,8 +21,8 @@
 ## 2. 이슈 · 브랜치
 
 - 이슈 1건 = 브랜치 1개 = PR 1건 · 이슈 양식 사용 **[차단]**
-- 브랜치: `main` + `feature/<이슈번호>-<내용>` 2종만 **[차단]**
-  - 오류 · 긴급 수정도 `feature/` · 영문 소문자 · 숫자 · 한글 · 하이픈만
+- 브랜치: `main` + `feature|fix|docs|chore/<이슈번호>-<내용>` 만 **[차단]**
+  - 오류 · 긴급 수정은 `fix/` · 영문 소문자 · 숫자 · 한글 · 하이픈만
   - 생성: `BASE_BRANCH=main bash scripts/start-work.sh feature|fix` 또는 이슈 화면 Development → Create a branch
 - main 직접 push · 강제 push · 삭제 금지 **[차단]**
 
@@ -36,7 +36,7 @@
   - 요약 · 현업 영향은 버전 요약에 자동 취합 → 현업이 읽는 문장으로 작성
   - 공지 필요 건: `현업-영향` 라벨 자동 부착
 - 약 400줄 초과 · 무관한 변경 혼합 시 분할 **[확인]**
-- 본문 수정 후 재검사: Checks → PR Intake → Re-run jobs
+- 본문 수정 후 재검사: Checks → PR Intake v2 → Re-run jobs
 
 ## 4. 검토 · 승인
 
@@ -50,7 +50,7 @@
 
 ## 5. 버전 · 배포
 
-- 버전 발행: Actions → 「버전 발행」 → MAJOR · MINOR · PATCH 선택 (레포 쓰기 권한자 + Enterprise 관리자)
+- 버전 발행: Actions → 「운영 반영 · 공통 자동화」 → 작업 「버전 발행」 → MAJOR · MINOR · PATCH 선택 (레포 쓰기 권한자 + Enterprise 관리자)
 
 | 종류 | 기준 | 예시 |
 |---|---|---|
