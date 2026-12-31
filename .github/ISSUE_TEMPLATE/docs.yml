@@ -10,7 +10,7 @@ body:
     id: system
     attributes:
       label: 시스템
-      options: [FMS, ePASS, 월간보고, 구매MRO, Sayme, 기타]
+      options: [FMS, ePASS, 월간보고, 구매MRO, Sayme, AI회의록, 기타]
     validations:
       required: true
   - type: dropdown
